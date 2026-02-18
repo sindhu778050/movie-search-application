@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="controls">
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+        </div>
+
+        <div class="header">
+            <h1>🎬 Movie Search</h1>
+            <p>Discover your favorite movies and explore details</p>
+        </div>
+
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="Search for movies..." />
+                <button class="search-btn" id="searchBtn">🔍 Search</button>
+            </div>
+            <div class="search-history" id="searchHistory"></div>
+        </div>
+
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p style="margin-top: 20px; font-size: 1.1rem;">Loading movies...</p>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+
+        <div class="movies-grid" id="moviesGrid"></div>
+
+        <div class="modal" id="movieModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <img class="modal-poster" id="modalPoster" src="" alt="Movie Poster">
+                    <button class="close-btn" id="closeModal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <div class="modal-meta" id="modalMeta"></div>
+                    <div class="modal-plot" id="modalPlot"></div>
+                    <div class="modal-details" id="modalDetails"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
